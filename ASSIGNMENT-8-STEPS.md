@@ -25,7 +25,7 @@ Commands: `docker run -d --name devops-flask-container -p 5000:5000 devops-flask
 Commands: `docker logs devops-flask-container` `docker stop devops-flask-container` `docker restart devops-flask-container` `docker stop devops-flask-container` `docker rm devops-flask-container`
 
 **8. Add the README.** Added `README.md` with the application details, prerequisites, Git commands, Docker build/run commands and testing steps.
-Commands: `git add README.md` `git commit -m "Add README documentation"` `git push origin main`
+Commands: `git add README.md` `git commit -m "Add README and assignment documentation"` `git push origin main`
 
 **GitHub repository:** https://github.com/MyselfDebdatta/devops-flask-docker-project
 **Pull request:** https://github.com/MyselfDebdatta/devops-flask-docker-project/pull/1
